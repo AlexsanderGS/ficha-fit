@@ -92,7 +92,7 @@ export function initPdf() {
                 </td>
                 <td>${escapeHTML(exercise.series || "-")}</td>
                 <td>${escapeHTML(exercise.repetitions || "-")}</td>
-                <td class="load-cell"></td>
+                <td class="load-cell">${escapeHTML(exercise.load || "-")}</td>
                 <td>${escapeHTML(exercise.rest || "-")}</td>
               </tr>
             `,
